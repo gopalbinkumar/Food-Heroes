@@ -1,0 +1,42 @@
+.demo-switch {
+  position: fixed;
+  z-index: 100;
+  right: 18px;
+  bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #173f2e;
+  color: #fff;
+  padding: 8px 10px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px #123b2c55;
+  font:
+    700 10px "DM Sans",
+    sans-serif;
+  letter-spacing: 1px;
+}
+.demo-switch select {
+  border: 0;
+  border-radius: 7px;
+  background: #e7f3e8;
+  color: #174932;
+  padding: 8px;
+  font:
+    700 12px "DM Sans",
+    sans-serif;
+  max-width: 145px;
+}
+.demo-switch button{border:0;border-radius:7px;background:#ffffff23;color:#fff;padding:8px;font:700 12px 'DM Sans',sans-serif}
+.auth-overlay{position:fixed;inset:0;z-index:110;overflow:auto;background:#fff}
+@media (max-width: 700px) {
+  .demo-switch {
+    bottom: auto;
+    top: 75px;
+    right: 8px;
+    box-shadow: 0 5px 15px #123b2c33;
+  }
+  .demo-switch span {
+    display: none;
+  }
+}
